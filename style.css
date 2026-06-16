@@ -1,0 +1,103 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: Arial, sans-serif;
+}
+
+body {
+ background-color: #eef2f6;
+}
+
+.ekrani {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ min-height: 100vh;
+}
+
+.barti {
+ width: 630px;
+ background-color: #ffffff;
+ border-radius: 8px;
+ overflow: hidden;
+ box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.zeda-nawili {
+ padding: 30px;
+}
+.mtsvane-satauri {
+ color: #2ab2af;
+ font-size: 22px;
+ margin-bottom: 15px;
+}
+.yviteli-teqsti {
+ color: #c0df34;
+ font-size: 15px;
+ margin-bottom: 12px;
+}
+.ghia-teqsti {
+ color: #98a6bd;
+ font-size: 14px;
+ line-height: 1.5;
+}
+.qveda-nawili {
+ display: flex;
+}
+.marckhena-bloki, .marjvena-bloki {
+ flex: 1;
+ padding: 30px;
+ color: #ffffff;
+}
+.marckhena-bloki {
+ background-color: #2ab2af;
+}
+.marjvena-bloki {
+ background-color: #32c5c2;
+}
+.gamoatseris-satauri {
+ font-size: 16px;
+ margin-bottom: 15px;
+}
+.fasi-bloki {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ margin-bottom: 10px;
+}
+.didi-fasi {
+ font-size: 30px;
+ font-weight: bold;
+}
+.fasis-ganmarteba {
+ color: #e0f6f6;
+ font-size: 14px;
+ opacity: 0.8;
+}
+.dureba-teqsti {
+ font-size: 14px;
+ color: #ffffff;
+ margin-bottom: 25px;
+}
+.yviteli-knopka {
+ width: 100%;
+ background-color: #c0df34;
+ color: #ffffff;
+ border: none;
+ padding: 12px;
+ border-radius: 5px;
+ font-size: 15px;
+ font-weight: bold;
+ cursor: pointer;
+ box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.ratom-chven {
+ font-size: 16px;
+ margin-bottom: 15px;
+}
+.sia-teqsti {
+ font-size: 13px;
+ color: #e0f6f6;
+ margin-bottom: 6px;
+ opacity: 0.8;
+}
